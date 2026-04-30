@@ -1,0 +1,188 @@
+
+header {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+    background-color: #1a1a1a;
+    color: #fff;
+}
+
+.navegador {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+nav {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 0 20px;
+}
+
+nav ul {
+    display: grid;
+    grid-template-columns: (auto-fit, (100px, 1fr));
+    gap: 15px;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li a {
+    display: block;
+    padding: 10px;
+    text-align: center;
+    background-color: #333;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+main.contenido-principal {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 20px;
+}
+
+.introduccion {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+section {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 20px;
+}
+
+article {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+
+.lore {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.lore-texto {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+.lore-imagen {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    align-items: center;
+    justify-items: center;
+}
+
+.lore-imagen img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.curiosidades {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+
+.personajes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.personaje-item {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 15px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.personaje-item img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+
+.tierrasintermedias,
+.liurnia,
+.caelid,
+.leyndell {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.ubicacion-texto {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+.ubicacion-imagen {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    align-items: center;
+    justify-items: center;
+}
+
+.ubicacion-imagen img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.vialessignificado,
+.carmesisignificado,
+.ceruleassignificado,
+.medikasignificado,
+.armassignificado,
+.espadonesignificado,
+.dagassignificado,
+.varitassignificado,
+.espadasignificado {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+
+footer {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 20px;
+    text-align: center;
+    background-color: #1a1a1a;
+    color: #fff;
+    margin-top: 30px;
+}
+

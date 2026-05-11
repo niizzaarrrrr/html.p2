@@ -1,0 +1,225 @@
+body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background-color: #F5E6D3;
+    color: #000000;
+    line-height: 1.5;
+}
+
+header {
+    padding: 1rem;
+    text-align: center;
+    background-color: #333333;
+    color: #ffffff;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: normal;
+    color: #ffffff;
+}
+
+header h3,
+nav h3 {
+    margin: 0.5rem 0 0;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.navegador {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+nav {
+    padding: 0.5rem;
+    background-color: #333333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+nav ul li a {
+    padding: 0.25rem 0.5rem;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #555555;
+    color: #ffffff;
+}
+
+main.contenido-principal,
+main,
+section {
+    padding: 1rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+section {
+    margin-bottom: 1rem;
+}
+
+section article {
+    padding: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+section article h2,
+section article h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+section article p {
+    margin: 0 0 0.5rem;
+}
+
+.introduccion {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.intro-texto {
+    flex: 1;
+}
+
+.intro-imagen {
+    flex: 1;
+}
+
+.intro-imagen img {
+    width: 100%;
+    height: auto;
+}
+
+.lore,
+.personajes,
+.tierrasintermedias,
+.liurnia,
+.caelid,
+.leyndell,
+.vialessignificado,
+.carmesisignificado,
+.ceruleassignificado,
+.medikasignificado,
+.armassignificado,
+.espadonesignificado,
+.dagassignificado,
+.varitassignificado,
+.espadasignificado {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.personajes {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.personaje-item {
+    padding: 0.5rem;
+    text-align: center;
+}
+
+.personaje-item h3 {
+    margin-bottom: 0.25rem;
+    font-size: 1rem;
+}
+
+.personaje-item p {
+    margin-bottom: 0.5rem;
+}
+
+.ubicacion-texto,
+.lore-texto,
+.armassignificado,
+.espadonesignificado,
+.dagassignificado,
+.varitassignificado,
+.espadasignificado,
+.medikasignificado,
+.carmesisignificado,
+.ceruleassignificado {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.ubicacion-imagen,
+.lore-imagen {
+    display: flex;
+    justify-content: center;
+}
+
+.ubicacion-imagen img,
+.lore-imagen img {
+    max-width: 100%;
+    height: auto;
+}
+
+footer {
+    padding: 1rem;
+    text-align: center;
+    background-color: #333333;
+    color: #ffffff;
+}
+
+footer p {
+    margin: 0;
+    color: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .navegador {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .introduccion,
+    .lore,
+    .tierrasintermedias,
+    .liurnia,
+    .caelid,
+    .leyndell,
+    .vialessignificado,
+    .carmesisignificado,
+    .ceruleassignificado,
+    .medikasignificado,
+    .armassignificado,
+    .espadonesignificado,
+    .dagassignificado,
+    .varitassignificado,
+    .espadasignificado {
+        grid-template-columns: 1fr;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+}

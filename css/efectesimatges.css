@@ -1,0 +1,39 @@
+
+img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+}
+
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+section article img,
+.intro-imagen img,
+.lore-imagen img,
+.ubicacion-imagen img,
+.personaje-item img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease, filter 0.3s ease;
+    border-radius: 6px;
+}
+
+section article img:hover,
+.intro-imagen img:hover,
+.lore-imagen img:hover,
+.ubicacion-imagen img:hover,
+.personaje-item img:hover {
+    transform: scale(1.08) rotate(0.5deg);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    filter: brightness(1.1);
+}
+
+
+img {
+    opacity: 0.95;
+}
+
+img:hover {
+    opacity: 1;
+}
